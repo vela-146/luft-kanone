@@ -1,6 +1,6 @@
 # LUFT KANONE
 
-空気砲パズル 全300問
+空気砲パズル
 
 https://vela-146.github.io/luft-kanone/
 
